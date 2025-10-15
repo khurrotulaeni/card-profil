@@ -4,178 +4,14 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>kartu profil Aeny</title>
-<style>
-  :root{
-    --bg:#0f1724;
-    --card:#0b1220;
-    --muted:#9aa4b2;
-    --accent:#6ee7b7; 
-    --glass: rgba(255,255,255,0.04);
-    --radius:16px;
-    --maxw:380px;
-    --transition: 220ms ease;
-  }
+<link rel="stylesheet" href="style.css">
 
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    background: linear-gradient(180deg,#071021 0%, #0b1530 100%);
-    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-    color:#e6eef8;
-    padding:24px;
-  }
-
-  .profile-wrap{
-    width:100%;
-    max-width:var(--maxw);
-    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
-    border-radius:var(--radius);
-    box-shadow: 0 8px 30px rgba(4,8,20,0.7);
-    overflow:hidden;
-    border: 1px solid rgba(255,255,255,0.03);
-    transition: transform var(--transition), box-shadow var(--transition);
-  }
-  .profile-wrap:hover{
-    transform: translateY(-6px);
-    box-shadow: 0 18px 40px rgba(4,10,30,0.7);
-  }
-
-  .profile-header{
-    position:relative;
-    padding:20px;
-    background:
-      radial-gradient(600px 120px at 10% 0%, rgba(110,231,183,0.06), transparent 12%),
-      linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0));
-    display:flex;
-    gap:16px;
-    align-items:center;
-  }
-
-  .avatar{
-    width:88px;
-    height:88px;
-    border-radius:14px;
-    flex:0 0 88px;
-    overflow:hidden;
-    border:3px solid rgba(255,255,255,0.06);
-    background:var(--glass);
-  }
-  .avatar img{width:100%;height:100%;object-fit:cover;display:block}
-
-  .person-info{
-    flex:1;
-  }
-  .name{
-    font-size:1.05rem;
-    font-weight:600;
-    letter-spacing:0.2px;
-    margin-bottom:4px;
-  }
-  .role{
-    font-size:0.85rem;
-    color:var(--muted);
-    margin-bottom:8px;
-  }
-
-  .stats{
-    display:flex;
-    gap:8px;
-    align-items:center;
-    font-size:0.82rem;
-  }
-  .stat{
-    background: rgba(255,255,255,0.02);
-    padding:6px 8px;
-    border-radius:10px;
-    color:var(--muted);
-    display:flex;
-    gap:8px;
-    align-items:center;
-  }
-  .stat strong{color:var(--accent);font-weight:700}
-
-  .profile-body{
-    padding:18px 20px 20px 20px;
-  }
-  .bio{
-    color:var(--muted);
-    font-size:0.92rem;
-    line-height:1.4;
-    margin-bottom:12px;
-  }
-
-  .links{
-    display:flex;
-    gap:8px;
-    flex-wrap:wrap;
-    margin-bottom:14px;
-  }
-  .link-btn{
-    display:inline-flex;
-    gap:8px;
-    align-items:center;
-    padding:8px 12px;
-    border-radius:10px;
-    text-decoration:none;
-    font-size:0.88rem;
-    background: rgba(255,255,255,0.02);
-    color:var(--muted);
-    transition: background var(--transition), transform var(--transition);
-  }
-  .link-btn:hover{ transform: translateY(-3px); background: rgba(255,255,255,0.03); color: #fff }
-
-  .actions{
-    display:flex;
-    gap:10px;
-    margin-top:4px;
-  }
-  .btn{
-    flex:1;
-    padding:10px 12px;
-    border-radius:10px;
-    border: none;
-    cursor:pointer;
-    font-weight:600;
-    font-size:0.95rem;
-    transition: transform var(--transition);
-  }
-  .btn:active{ transform: translateY(1px) }
-  .btn-primary{
-    background: linear-gradient(90deg, var(--accent), #34d399);
-    color: #042026;
-    box-shadow: 0 6px 18px rgba(110,231,183,0.12);
-  }
-  .btn-ghost{
-    background: transparent;
-    color: var(--muted);
-    border: 1px solid rgba(255,255,255,0.04);
-  }
-
-  .meta{
-    margin-top:12px;
-    font-size:0.78rem;
-    color:var(--muted);
-    display:flex;
-    justify-content:space-between;
-    gap:8px;
-  }
-
-  @media (max-width:420px){
-    :root{--maxw:92vw}
-    .avatar{width:72px;height:72px;border-radius:12px}
-    .profile-header{padding:14px}
-  }
-</style>
 </head>
 <body>
 
 <article class="profile-wrap" aria-label="Kartu profil">
   <header class="profile-header">
     <div class="avatar" aria-hidden="true">
-      <!-- ganti src ke foto kamu -->
       <img src="fotoku.jpg" alt="Foto profil">
     </div>
 
@@ -227,3 +63,4 @@
 </script>
 </body>
 </html>
+
